@@ -147,3 +147,19 @@ Feature: Keyboard shortcuts
     When I press "C-c <up>"
     And emacs reads output
     Then window should change size with "shrink-window"
+
+  Scenario: Fast window kill (f12)
+    Given emacs loads
+    And test buffer is "fast-win-kill"
+    And selected buffer is "fast-win-kill"
+
+    Then window count should be "1"
+
+    When I press "C-x 2"
+    And emacs reads output
+    Then window count should be "2"
+
+    When I press "<f12>" without queries
+    And emacs reads output
+    Then window count should be "1"
+    And test buffer should not exist

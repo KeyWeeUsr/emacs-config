@@ -45,7 +45,15 @@
            (timeout (if env-timeout (string-to-number env-timeout) default)))
       (accept-process-output nil timeout))))
 
-(Before)
+(Then "^test buffer should not exist$"
+  (lambda ()
+    (unless test-buffer
+      (error "Test buffer was already empty, bad setup!"))
+    (should-not (get-buffer test-buffer))))
+
+(Before
+ (delete-other-frames)
+ (delete-other-windows))
 
 (After
  (setq tests-run (1+ tests-run))

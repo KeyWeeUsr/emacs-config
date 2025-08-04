@@ -55,7 +55,8 @@
 
 (Given "^selected buffer is \"\\([^\"]+\\)\"$"
   (lambda (buff-name)
-    (let ((buff (get-buffer buff-name)))
+    (let ((buff (get-buffer buff-name))
+          (display-buffer-alist '((".*" display-buffer-same-window))))
       (display-buffer buff)
       (select-window (get-buffer-window buff))
       (setq test-buffer-window-properties
@@ -106,3 +107,7 @@
 (Then "^window should change size with \"\\([^\"]+\\)\"$"
   (lambda (arg)
     (should (string= arg (car bindings-mock-calls)))))
+
+(Then "^window count should be \"\\([^\"]+\\)\"$"
+  (lambda (count)
+    (should (= (string-to-number count) (length (window-list))))))
