@@ -3,7 +3,7 @@
 ;; Copyright (C) 2016 - 2025, KeyWeeUsr(Peter Badida) <keyweeusr@gmail.com>
 
 ;; Author: KeyWeeUsr
-;; Version: 6.7
+;; Version: 6.8
 
 ;; (elpaca)
 ;; Package-Requires: ((emacs "27.1"))
@@ -827,9 +827,11 @@ and DATA."
 (progn
   (declare-function my-set-org-roam-directory ".emacs")
   (declare-function my-org-roam-node-find ".emacs")
+  (use-package magit-section
+    :ensure (:ref "28d272ce0bcecc2e312d22ed15a48ad4cea564eb"))
   (use-package org-roam
     :ensure (:depth 1)
-    :after (keepass-mode org)
+    :after (magit-section keepass-mode org)
     :config
     (progn
       ;; (setq org-roam-database-connector 'libsqlite3)
