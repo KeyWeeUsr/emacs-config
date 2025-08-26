@@ -3,7 +3,7 @@
 ;; Copyright (C) 2016 - 2025, KeyWeeUsr(Peter Badida) <keyweeusr@gmail.com>
 
 ;; Author: KeyWeeUsr
-;; Version: 6.6
+;; Version: 6.7
 
 ;; (elpaca)
 ;; Package-Requires: ((emacs "27.1"))
@@ -96,7 +96,8 @@ Optional argument ATTEMPTS-LEFT limits the recursion."
 (my-init-early-init)
 
 ;; note(elpaca,begin): installer
-(defvar elpaca-lock-file (format "%s.elpaca.lock" user-init-file))
+(defvar elpaca-lock-file
+  (format "%s.elpaca.lock" (or user-init-file ".emacs")))
 (defvar elpaca-installer-version 0.10)
 (defvar elpaca-directory (expand-file-name "elpaca/" user-emacs-directory))
 (defvar elpaca-builds-directory (expand-file-name "builds/" elpaca-directory))
