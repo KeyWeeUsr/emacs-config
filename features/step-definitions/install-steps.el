@@ -1,4 +1,5 @@
 ;; -*- lexical-binding: t; -*-
+(defvar install-timer nil)
 (defvar basic-test-elpaca-loaded nil)
 (Given "^dot emacs exists$"
   (lambda ()
@@ -9,6 +10,22 @@
     (add-hook 'elpaca-after-init-hook
               (lambda () (setq basic-test-elpaca-loaded t)))
     (setq elpaca-verbosity 100)
+    (setq install-timer
+          (run-with-timer
+           0 60
+           (lambda (&rest _)
+             (require 'elpaca)
+             (with-current-buffer (get-buffer-create elpaca-log-buffer)
+               (message "--- timer: elpaca log beg buffer ---")
+               (message "%s" (buffer-string))
+               (message "--- timer: elpaca log end buffer ---")
+               (message "--- timer: elpaca beg UI entries (in log) ---")
+               (when (boundp 'elpaca-ui-entries)
+                 (dolist (pkg elpaca-ui-entries)
+                   (message "*** --- timer: elpaca beg package %S ---" pkg)
+                   (message "%s" (ignore-errors (elpaca-info (caar pkg))))
+                   (message "*** --- timer: elpaca end package %S ---" pkg)))
+               (message "--- timer: elpaca end UI entries (in log) ---")))))
     (load ".emacs")))
 
 (Then "^it should install Elpaca$"
@@ -195,4 +212,6 @@
             (message "%s" (buffer-string))
             (message "--- compile end buffer ---"))
           (should (= expected
-                     (or (alist-get 'finished elpaca--status-counts) 0))))))))
+                     (or (alist-get 'finished elpaca--status-counts) 0)))))
+      (when install-timer
+        (cancel-timer install-timer)))))
