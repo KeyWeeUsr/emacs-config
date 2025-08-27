@@ -7,7 +7,7 @@
          (:package "espuds" :repo "ecukes/espuds" :fetcher github :files
                    ("*.el" "*.el.in" "dir" "*.info" "*.texi" "*.texinfo" "doc/dir" "doc/*.info" "doc/*.texi" "doc/*.texinfo" "lisp/*.el" "docs/dir" "docs/*.info" "docs/*.texi" "docs/*.texinfo"
                     (:exclude ".dir-locals.el" "test.el" "tests.el" "*-test.el" "*-tests.el" "LICENSE" "README*" "*-pkg.el"))
-                   :source "MELPA" :protocol https :inherit t :depth treeless :ref "cd1582e65637354b4ff3be6f534b6452901d7d1e"))
+                   :source "MELPA" :protocol https :inherit t :depth treeless :ref "caabe6ad98253e868e1922d6b23308e8d5b6aedd"))
  (commander :source #1# :recipe
             (:package "commander" :repo "rejeep/commander.el" :fetcher github :files
                       ("*.el" "*.el.in" "dir" "*.info" "*.texi" "*.texinfo" "doc/dir" "doc/*.info" "doc/*.texi" "doc/*.texinfo" "lisp/*.el" "docs/dir" "docs/*.info" "docs/*.texi" "docs/*.texinfo"
@@ -60,14 +60,14 @@
  (llama :source #1# :recipe
         (:package "llama" :fetcher github :repo "tarsius/llama" :files
                   ("llama.el" ".dir-locals.el")
-                  :source "MELPA" :protocol https :inherit t :depth treeless :ref "c1b320d6308a68d8841116745310cc55ac5ce74b"))
+                  :source "MELPA" :protocol https :inherit t :depth treeless :ref "5990ae7b5cba3425252f64b9377352c9a01690d5"))
  (compat :source #1# :recipe
          (:package "compat" :repo
                    ("https://github.com/emacs-compat/compat" . "compat")
                    :files
                    ("*"
                     (:exclude ".git"))
-                   :source "GNU ELPA" :protocol https :inherit t :depth treeless :ref "1045edbc731d3d849a623d515879d21e1e066e04"))
+                   :source "GNU ELPA" :protocol https :inherit t :depth treeless :ref "cccd41f549fa88031a32deb26253b462021d7e12"))
  (magit-section :source #1# :recipe
                 (:package "magit-section" :fetcher github :repo "magit/magit" :files
                           ("lisp/magit-section.el" "docs/magit-section.texi" "magit-section-pkg.el")
@@ -75,30 +75,30 @@
  (emacsql :source #1# :recipe
           (:package "emacsql" :fetcher github :repo "magit/emacsql" :files
                     (:defaults "README.md" "sqlite")
-                    :source "MELPA" :protocol https :inherit t :depth treeless :ref "f111b0acc79eadeeb3c6c1332d943f11fd6932ff"))
+                    :source "MELPA" :protocol https :inherit t :depth treeless :ref "bc6713fb763388f43111ba1488df9263d5dc505b"))
  (ecukes :source #1# :recipe
          (:package "ecukes" :fetcher github :repo "ecukes/ecukes" :files
                    ("ecukes*" "templates" "bin" "reporters")
-                   :source "MELPA" :protocol https :inherit t :depth 1 :ref "5cfc8ddf0bd86e5c8ddd511eaf9ea84b6c926a97"))
+                   :source "MELPA" :protocol https :inherit t :depth 1 :ref "611074cdeeaa67be617af94dae8d4e9c7909f14c"))
  (package-lint :source #1# :recipe
                (:package "package-lint" :fetcher github :repo "purcell/package-lint" :files
                          (:defaults "data"
                                     (:exclude "*flymake.el"))
-                         :source "MELPA" :protocol https :inherit t :depth 1 :ref "2dc48e5fb9c37390d9290d4f5ab371c39b7a3829"))
+                         :source "MELPA" :protocol https :inherit t :depth 1 :ref "078f403d57e3056338ef45e37973e7a27297f545"))
  (verb :source #1# :recipe
        (:package "verb" :repo "federicotdn/verb" :fetcher github :files
                  ("*.el" "*.el.in" "dir" "*.info" "*.texi" "*.texinfo" "doc/dir" "doc/*.info" "doc/*.texi" "doc/*.texinfo" "lisp/*.el" "docs/dir" "docs/*.info" "docs/*.texi" "docs/*.texinfo"
                   (:exclude ".dir-locals.el" "test.el" "tests.el" "*-test.el" "*-tests.el" "LICENSE" "README*" "*-pkg.el"))
-                 :source "MELPA" :protocol https :inherit t :depth 1 :ref "cc1d05d8890a98f576632632f38da2875c5f8a84"))
+                 :source "MELPA" :protocol https :inherit t :depth 1 :ref "e818377f2ceddf5670dcd9a32d3de0e8bf82a8f1"))
  (feature-mode :source #1# :recipe
-               (:package "feature-mode" :repo "michaelklishin/cucumber.el" :fetcher github :files
-                         ("*.el" "i18n.yml" "snippets" "support")
-                         :source "MELPA" :protocol https :inherit t :depth 1 :ref "b788d49624c7a4eb4a3bce475cd4ce1e08d5193d"))
+               (:package "feature-mode" :repo "freesteph/cucumber.el" :fetcher github :files
+                         (:defaults "gherkin-languages.json" "snippets" "support")
+                         :source "MELPA" :protocol https :inherit t :depth 1 :ref "2a9de28378af3da71685e8627a4242a4275006a5"))
  (rust-mode :source #1# :recipe
             (:package "rust-mode" :repo "rust-lang/rust-mode" :fetcher github :files
                       ("*.el" "*.el.in" "dir" "*.info" "*.texi" "*.texinfo" "doc/dir" "doc/*.info" "doc/*.texi" "doc/*.texinfo" "lisp/*.el" "docs/dir" "docs/*.info" "docs/*.texi" "docs/*.texinfo"
                        (:exclude ".dir-locals.el" "test.el" "tests.el" "*-test.el" "*-tests.el" "LICENSE" "README*" "*-pkg.el"))
-                      :source "MELPA" :protocol https :inherit t :depth 1 :ref "25d91cff281909e9b7cb84e31211c4e7b0480f94"))
+                      :source "MELPA" :protocol https :inherit t :depth 1 :ref "9915b3a585a7a75e9126df9e0e9d1df8057ae3cf"))
  (lark-mode :source #1# :recipe
             (:package "lark-mode" :repo "taquangtrung/lark-mode" :fetcher github :files
                       ("*.el" "*.el.in" "dir" "*.info" "*.texi" "*.texinfo" "doc/dir" "doc/*.info" "doc/*.texi" "doc/*.texinfo" "lisp/*.el" "docs/dir" "docs/*.info" "docs/*.texi" "docs/*.texinfo"
@@ -108,7 +108,7 @@
                 (:package "markdown-mode" :fetcher github :repo "jrblevin/markdown-mode" :files
                           ("*.el" "*.el.in" "dir" "*.info" "*.texi" "*.texinfo" "doc/dir" "doc/*.info" "doc/*.texi" "doc/*.texinfo" "lisp/*.el" "docs/dir" "docs/*.info" "docs/*.texi" "docs/*.texinfo"
                            (:exclude ".dir-locals.el" "test.el" "tests.el" "*-test.el" "*-tests.el" "LICENSE" "README*" "*-pkg.el"))
-                          :source "MELPA" :protocol https :inherit t :depth 1 :ref "0a522bf682c977b39f449b0edc63ebf1db14aa04"))
+                          :source "MELPA" :protocol https :inherit t :depth 1 :ref "d51c469133d220823cc6ab50ff8e8743ed6e42fb"))
  (yaml-mode :source #1# :recipe
             (:package "yaml-mode" :repo "yoshiki/yaml-mode" :fetcher github :files
                       ("*.el" "*.el.in" "dir" "*.info" "*.texi" "*.texinfo" "doc/dir" "doc/*.info" "doc/*.texi" "doc/*.texinfo" "lisp/*.el" "docs/dir" "docs/*.info" "docs/*.texi" "docs/*.texinfo"
@@ -117,7 +117,7 @@
  (go-mode :source #1# :recipe
           (:package "go-mode" :repo "dominikh/go-mode.el" :fetcher github :files
                     ("go-mode.el")
-                    :source "MELPA" :protocol https :inherit t :depth 1 :ref "602d73e22646b1b98b2eb97927fd426c0d1d2f92"))
+                    :source "MELPA" :protocol https :inherit t :depth 1 :ref "0ed3c5227e7f622589f1411b4939c3ee34711ebd"))
  (httprepl :source #1# :recipe
            (:package "httprepl" :fetcher github :repo "gregsexton/httprepl.el" :files
                      ("*.el" "*.el.in" "dir" "*.info" "*.texi" "*.texinfo" "doc/dir" "doc/*.info" "doc/*.texi" "doc/*.texinfo" "lisp/*.el" "docs/dir" "docs/*.info" "docs/*.texi" "docs/*.texinfo"
@@ -132,7 +132,7 @@
                   (:package "dockerfile-mode" :fetcher github :repo "spotify/dockerfile-mode" :files
                             ("*.el" "*.el.in" "dir" "*.info" "*.texi" "*.texinfo" "doc/dir" "doc/*.info" "doc/*.texi" "doc/*.texinfo" "lisp/*.el" "docs/dir" "docs/*.info" "docs/*.texi" "docs/*.texinfo"
                              (:exclude ".dir-locals.el" "test.el" "tests.el" "*-test.el" "*-tests.el" "LICENSE" "README*" "*-pkg.el"))
-                            :source "MELPA" :protocol https :inherit t :depth 1 :ref "7ce17e054eca4d56ca8bc1e4a6a0dbf58efd8d52"))
+                            :source "MELPA" :protocol https :inherit t :depth 1 :ref "8135740bfc6ad96ab82d39d9fe68dbce56180f4c"))
  (company-quickhelp :source #1# :recipe
                     (:package "company-quickhelp" :fetcher github :repo "company-mode/company-quickhelp" :files
                               ("*.el" "*.el.in" "dir" "*.info" "*.texi" "*.texinfo" "doc/dir" "doc/*.info" "doc/*.texi" "doc/*.texinfo" "lisp/*.el" "docs/dir" "docs/*.info" "docs/*.texi" "docs/*.texinfo"
@@ -142,7 +142,7 @@
           (:package "company" :fetcher github :repo "company-mode/company-mode" :files
                     (:defaults "icons"
                                ("images/small" "doc/images/small/*.png"))
-                    :source "MELPA" :protocol https :inherit t :depth 1 :ref "8d599ebc8a9aca27c0a6157aeb31c5b7f05ed0a3"))
+                    :source "MELPA" :protocol https :inherit t :depth 1 :ref "ca045bc54411f274779057d94a1807efe7f8d2a6"))
  (which-key :source #1# :recipe
             (:package "which-key" :repo "justbur/emacs-which-key" :fetcher github :files
                       ("*.el" "*.el.in" "dir" "*.info" "*.texi" "*.texinfo" "doc/dir" "doc/*.info" "doc/*.texi" "doc/*.texinfo" "lisp/*.el" "docs/dir" "docs/*.info" "docs/*.texi" "docs/*.texinfo"
@@ -152,29 +152,25 @@
           (:package "helpful" :repo "Wilfred/helpful" :fetcher github :files
                     ("*.el" "*.el.in" "dir" "*.info" "*.texi" "*.texinfo" "doc/dir" "doc/*.info" "doc/*.texi" "doc/*.texinfo" "lisp/*.el" "docs/dir" "docs/*.info" "docs/*.texi" "docs/*.texinfo"
                      (:exclude ".dir-locals.el" "test.el" "tests.el" "*-test.el" "*-tests.el" "LICENSE" "README*" "*-pkg.el"))
-                    :source "MELPA" :protocol https :inherit t :depth 1 :ref "6a4d5e0760ba96a24cd13052233c6edfb34d022c"))
+                    :source "MELPA" :protocol https :inherit t :depth 1 :ref "03756fa6ad4dcca5e0920622b1ee3f70abfc4e39"))
  (terraform-mode :source #1# :recipe
                  (:package "terraform-mode" :repo "hcl-emacs/terraform-mode" :fetcher github :files
                            ("*.el" "*.el.in" "dir" "*.info" "*.texi" "*.texinfo" "doc/dir" "doc/*.info" "doc/*.texi" "doc/*.texinfo" "lisp/*.el" "docs/dir" "docs/*.info" "docs/*.texi" "docs/*.texinfo"
                             (:exclude ".dir-locals.el" "test.el" "tests.el" "*-test.el" "*-tests.el" "LICENSE" "README*" "*-pkg.el"))
-                           :source "MELPA" :protocol https :inherit t :depth 1 :ref "5bdd734a87f67f6574664f63eb4d02a0bc74c0d0"))
- (elfeed-tube-mpv :source #1# :recipe
-                  (:package "elfeed-tube-mpv" :repo "karthink/elfeed-tube" :fetcher github :files
-                            ("elfeed-tube-mpv.el")
-                            :source "MELPA" :protocol https :inherit t :depth 1 :ref "ce2b5071d153fdda15ad6166a33f1846084d7504"))
+                           :source "MELPA" :protocol https :inherit t :depth 1 :ref "80383ff42bd0047cde6e3a1dfb87bdb9e0340da3"))
  (elfeed-tube :source #1# :recipe
               (:package "elfeed-tube" :repo "karthink/elfeed-tube" :fetcher github :files
-                        ("elfeed-tube.el" "elfeed-tube-utils.el" "elfeed-tube-fill.el")
-                        :source "MELPA" :protocol https :inherit t :depth 1 :ref "ce2b5071d153fdda15ad6166a33f1846084d7504"))
+                        (:defaults (:exclude "elfeed-tube-mpv.el"))
+                        :source "MELPA" :protocol https :inherit t :depth 1 :ref "99e55ac428dc50bff271575cffddc5060f22087d"))
  (elfeed-org :source #1# :recipe
              (:package "elfeed-org" :repo "remyhonig/elfeed-org" :fetcher github :files
                        ("*.el" "*.el.in" "dir" "*.info" "*.texi" "*.texinfo" "doc/dir" "doc/*.info" "doc/*.texi" "doc/*.texinfo" "lisp/*.el" "docs/dir" "docs/*.info" "docs/*.texi" "docs/*.texinfo"
                         (:exclude ".dir-locals.el" "test.el" "tests.el" "*-test.el" "*-tests.el" "LICENSE" "README*" "*-pkg.el"))
-                       :source "MELPA" :protocol https :inherit t :depth 1 :ref "1197cf29f6604e572ec604874a8f50b58081176a"))
+                       :source "MELPA" :protocol https :inherit t :depth 1 :ref "34c0b4d758942822e01a5dbe66b236e49a960583"))
  (elfeed :source #1# :recipe
          (:package "elfeed" :repo "skeeto/elfeed" :fetcher github :files
                    (:defaults "README.md")
-                   :source "MELPA" :protocol https :inherit t :depth 1 :ref "a39fb78e34ee25dc8baea83376f929d7c128344f"))
+                   :source "MELPA" :protocol https :inherit t :depth 1 :ref "904b6d4feca78e7e5336d7dbb7b8ba53b8c4dac1"))
  (dbml-mode :source #1# :recipe
             (:package "dbml-mode" :fetcher github :repo "KeyWeeUsr/dbml-mode" :files
                       ("*.el" "*.el.in" "dir" "*.info" "*.texi" "*.texinfo" "doc/dir" "doc/*.info" "doc/*.texi" "doc/*.texinfo" "lisp/*.el" "docs/dir" "docs/*.info" "docs/*.texi" "docs/*.texinfo"
@@ -193,22 +189,22 @@
  (kivy-mode :source #1# :recipe
             (:package "kivy-mode" :repo "kivy/kivy" :fetcher github :files
                       ("kivy/tools/highlight/kivy-mode.el")
-                      :source "MELPA" :protocol https :inherit t :depth 1 :ref "6e12b8e2bee0adfda74a5b6bfe25e91839d62b7d"))
+                      :source "MELPA" :protocol https :inherit t :depth 1 :ref "a0f1753c6313cd68584c6aca3691c2380445d660"))
  (typewriter-roll-mode :source #1# :recipe
                        (:package "typewriter-roll-mode" :fetcher github :repo "KeyWeeUsr/typewriter-roll-mode" :files
                                  ("*.el" "*.el.in" "dir" "*.info" "*.texi" "*.texinfo" "doc/dir" "doc/*.info" "doc/*.texi" "doc/*.texinfo" "lisp/*.el" "docs/dir" "docs/*.info" "docs/*.texi" "docs/*.texinfo"
                                   (:exclude ".dir-locals.el" "test.el" "tests.el" "*-test.el" "*-tests.el" "LICENSE" "README*" "*-pkg.el"))
-                                 :source "MELPA" :protocol https :inherit t :depth 1 :ref "3150051af06b1d3c8134433b48ae25ed0c78bf13"))
+                                 :source "MELPA" :protocol https :inherit t :depth 1 :ref "dd6738e86db6492c945e3a9238e0cfbe154ad98b"))
  (mermaid-docker-mode :source #1# :recipe
                       (:package "mermaid-docker-mode" :fetcher github :repo "KeyWeeUsr/mermaid-docker-mode" :files
                                 ("*.el" "*.el.in" "dir" "*.info" "*.texi" "*.texinfo" "doc/dir" "doc/*.info" "doc/*.texi" "doc/*.texinfo" "lisp/*.el" "docs/dir" "docs/*.info" "docs/*.texi" "docs/*.texinfo"
                                  (:exclude ".dir-locals.el" "test.el" "tests.el" "*-test.el" "*-tests.el" "LICENSE" "README*" "*-pkg.el"))
-                                :source "MELPA" :protocol https :inherit t :depth 1 :ref "d40e4a4c031f363b58ef1cef9eefc097d4c4d85a"))
+                                :source "MELPA" :protocol https :inherit t :depth 1 :ref "ce5f941cdb1bb360872bd5f80574a50d23f85531"))
  (mermaid-mode :source #1# :recipe
                (:package "mermaid-mode" :repo "abrochard/mermaid-mode" :fetcher github :files
                          ("*.el" "*.el.in" "dir" "*.info" "*.texi" "*.texinfo" "doc/dir" "doc/*.info" "doc/*.texi" "doc/*.texinfo" "lisp/*.el" "docs/dir" "docs/*.info" "docs/*.texi" "docs/*.texinfo"
                           (:exclude ".dir-locals.el" "test.el" "tests.el" "*-test.el" "*-tests.el" "LICENSE" "README*" "*-pkg.el"))
-                         :source "MELPA" :protocol https :inherit t :depth 1 :ref "e74d4da7612c7a88e07f9dd3369e3b9fd36f396c"))
+                         :source "MELPA" :protocol https :inherit t :depth 1 :ref "9535d513b41ed11bcd91f644815e2db6430c1560"))
  (decor :source #1# :recipe
         (:package "decor" :fetcher github :repo "KeyWeeUsr/decor" :files
                   ("*.el" "*.el.in" "dir" "*.info" "*.texi" "*.texinfo" "doc/dir" "doc/*.info" "doc/*.texi" "doc/*.texinfo" "lisp/*.el" "docs/dir" "docs/*.info" "docs/*.texi" "docs/*.texinfo"
@@ -226,20 +222,20 @@
  (org-roam :source #1# :recipe
            (:package "org-roam" :fetcher github :repo "org-roam/org-roam" :files
                      (:defaults "extensions/*")
-                     :source "MELPA" :protocol https :inherit t :depth 1 :ref "0037daaf3eb2d1c3a1c215efb4d38a32db140224"))
+                     :source "MELPA" :protocol https :inherit t :depth 1 :ref "7ce95a286ba7d0383f2ab16ca4cdbf79901921ff"))
  (lv :source #1# :recipe
      (:package "lv" :repo "abo-abo/hydra" :fetcher github :files
                ("lv.el")
-               :source "MELPA" :protocol https :inherit t :depth treeless :ref "317e1de33086637579a7aeb60f77ed0405bf359b"))
+               :source "MELPA" :protocol https :inherit t :depth treeless :ref "59a2a45a35027948476d1d7751b0f0215b1e61aa"))
  (hydra :source #1# :recipe
         (:package "hydra" :repo "abo-abo/hydra" :fetcher github :files
                   (:defaults
                    (:exclude "lv.el"))
-                  :source "MELPA" :protocol https :inherit t :depth treeless :ref "317e1de33086637579a7aeb60f77ed0405bf359b"))
+                  :source "MELPA" :protocol https :inherit t :depth treeless :ref "59a2a45a35027948476d1d7751b0f0215b1e61aa"))
  (dash :source #1# :recipe
        (:package "dash" :fetcher github :repo "magnars/dash.el" :files
                  ("dash.el" "dash.texi")
-                 :source "MELPA" :protocol https :inherit t :depth treeless :ref "1de9dcb83eacfb162b6d9a118a4770b1281bcd84"))
+                 :source "MELPA" :protocol https :inherit t :depth treeless :ref "af5ea5d8a13735fa27d2c3e6f756d065639a7b45"))
  (s :source #1# :recipe
     (:package "s" :fetcher github :repo "magnars/s.el" :files
               ("*.el" "*.el.in" "dir" "*.info" "*.texi" "*.texinfo" "doc/dir" "doc/*.info" "doc/*.texi" "doc/*.texinfo" "lisp/*.el" "docs/dir" "docs/*.info" "docs/*.texi" "docs/*.texinfo"
@@ -247,22 +243,23 @@
               :source "MELPA" :protocol https :inherit t :depth treeless :ref "dda84d38fffdaf0c9b12837b504b402af910d01d"))
  (org :source #1# :recipe
       (:package "org" :repo
-                ("https://git.savannah.gnu.org/git/emacs/org-mode.git" . "org")
+                ("https://git.sr.ht/~bzg/org-mode" . "org")
                 :pre-build
                 (progn
                   (require 'elpaca-menu-org)
+                  (setq elpaca-menu-org-make-manual t)
                   (elpaca-menu-org--build))
                 :autoloads "org-loaddefs.el" :depth 1 :build
                 (:not elpaca--generate-autoloads-async)
                 :files
                 (:defaults
                  ("etc/styles/" "etc/styles/*" "doc/*.texi"))
-                :source "Org" :protocol https :inherit t :wait t :ref "6323accc4860e739f481fd16cfbe8df5e5277458"))
+                :source "Org" :protocol https :inherit t :wait t :ref "aec572a65777f61536fe2637a7de5ddac4274006"))
  (graphviz-dot-mode :source #1# :recipe
                     (:package "graphviz-dot-mode" :repo "ppareit/graphviz-dot-mode" :fetcher github :files
                               ("*.el" "*.el.in" "dir" "*.info" "*.texi" "*.texinfo" "doc/dir" "doc/*.info" "doc/*.texi" "doc/*.texinfo" "lisp/*.el" "docs/dir" "docs/*.info" "docs/*.texi" "docs/*.texinfo"
                                (:exclude ".dir-locals.el" "test.el" "tests.el" "*-test.el" "*-tests.el" "LICENSE" "README*" "*-pkg.el"))
-                              :source "MELPA" :protocol https :inherit t :depth 1 :ref "8ff793b13707cb511875f56e167ff7f980a31136"))
+                              :source "MELPA" :protocol https :inherit t :depth 1 :ref "2c7ba85d19cbed4984d0cab31aa33800ffa89f78"))
  (wc-mode :source #1# :recipe
           (:package "wc-mode" :fetcher github :repo "bnbeckwith/wc-mode" :files
                     ("*.el" "*.el.in" "dir" "*.info" "*.texi" "*.texinfo" "doc/dir" "doc/*.info" "doc/*.texi" "doc/*.texinfo" "lisp/*.el" "docs/dir" "docs/*.info" "docs/*.texi" "docs/*.texinfo"
@@ -291,17 +288,22 @@
            (:package "php-mode" :repo "emacs-php/php-mode" :fetcher github :files
                      ("*.el" "*.el.in" "dir" "*.info" "*.texi" "*.texinfo" "doc/dir" "doc/*.info" "doc/*.texi" "doc/*.texinfo" "lisp/*.el" "docs/dir" "docs/*.info" "docs/*.texi" "docs/*.texinfo"
                       (:exclude ".dir-locals.el" "test.el" "tests.el" "*-test.el" "*-tests.el" "LICENSE" "README*" "*-pkg.el"))
-                     :source "MELPA" :protocol https :inherit t :depth 1 :ref "5b6cc1c068ba759dcf30067ad1e048b3693a40d7"))
+                     :source "MELPA" :protocol https :inherit t :depth 1 :ref "40b8abed3079771e060dd99a56703520dabf5be4"))
  (popup :source #1# :recipe
         (:package "popup" :fetcher github :repo "auto-complete/popup-el" :files
                   ("*.el" "*.el.in" "dir" "*.info" "*.texi" "*.texinfo" "doc/dir" "doc/*.info" "doc/*.texi" "doc/*.texinfo" "lisp/*.el" "docs/dir" "docs/*.info" "docs/*.texi" "docs/*.texinfo"
                    (:exclude ".dir-locals.el" "test.el" "tests.el" "*-test.el" "*-tests.el" "LICENSE" "README*" "*-pkg.el"))
-                  :source "MELPA" :protocol https :inherit t :depth 1 :ref "47ce4bca22b66bd3f49e40af8a359e8cc28146de"))
+                  :source "MELPA" :protocol https :inherit t :depth 1 :ref "b189a4e8ccf18356395878c3d38a23df834d3898"))
  (diminish :source #1# :recipe
            (:package "diminish" :fetcher github :repo "myrjola/diminish.el" :files
                      ("*.el" "*.el.in" "dir" "*.info" "*.texi" "*.texinfo" "doc/dir" "doc/*.info" "doc/*.texi" "doc/*.texinfo" "lisp/*.el" "docs/dir" "docs/*.info" "docs/*.texi" "docs/*.texinfo"
                       (:exclude ".dir-locals.el" "test.el" "tests.el" "*-test.el" "*-tests.el" "LICENSE" "README*" "*-pkg.el"))
                      :source "MELPA" :protocol https :inherit t :depth 1 :ref "fbd5d846611bad828e336b25d2e131d1bc06b83d"))
+ (bfbuilder :source #1# :recipe
+            (:package "bfbuilder" :fetcher github :repo "zk-phi/bfbuilder" :files
+                      ("*.el" "*.el.in" "dir" "*.info" "*.texi" "*.texinfo" "doc/dir" "doc/*.info" "doc/*.texi" "doc/*.texinfo" "lisp/*.el" "docs/dir" "docs/*.info" "docs/*.texi" "docs/*.texinfo"
+                       (:exclude ".dir-locals.el" "test.el" "tests.el" "*-test.el" "*-tests.el" "LICENSE" "README*" "*-pkg.el"))
+                      :source "MELPA" :protocol https :inherit t :depth 1 :ref "689f320a9a1326cdeff43b8538e0d739f8519c4b"))
  (brainfuck-mode :source #1# :recipe
                  (:package "brainfuck-mode" :repo "tom-tan/brainfuck-mode" :fetcher github :files
                            ("*.el" "*.el.in" "dir" "*.info" "*.texi" "*.texinfo" "doc/dir" "doc/*.info" "doc/*.texi" "doc/*.texinfo" "lisp/*.el" "docs/dir" "docs/*.info" "docs/*.texi" "docs/*.texinfo"
@@ -309,7 +311,7 @@
                            :source "MELPA" :protocol https :inherit t :depth 1 :ref "36e69552bb3b97a4f888d362c59845651bd0d492"))
  (ascii-art-to-unicode :source #1# :recipe
                        (:package "ascii-art-to-unicode" :repo
-                                 ("https://git.savannah.gnu.org/git/emacs/elpa.git" . "ascii-art-to-unicode")
+                                 ("https://github.com/emacsmirror/gnu_elpa" . "ascii-art-to-unicode")
                                  :branch "externals/ascii-art-to-unicode" :files
                                  ("*"
                                   (:exclude ".git"))
@@ -322,12 +324,12 @@
  (auto-complete :source #1# :recipe
                 (:package "auto-complete" :fetcher github :repo "auto-complete/auto-complete" :files
                           ("*.el" "dict")
-                          :source "MELPA" :protocol https :inherit t :depth 1 :ref "79808b4c39a0005f549d32b9496669bc6a0c21ba"))
+                          :source "MELPA" :protocol https :inherit t :depth 1 :ref "74171c23c1a55b7069555ec9335feff928ff591e"))
  (syncthing :source #1# :recipe
             (:package "syncthing" :fetcher github :repo "KeyWeeUsr/emacs-syncthing" :files
                       ("*.el" "*.el.in" "dir" "*.info" "*.texi" "*.texinfo" "doc/dir" "doc/*.info" "doc/*.texi" "doc/*.texinfo" "lisp/*.el" "docs/dir" "docs/*.info" "docs/*.texi" "docs/*.texinfo"
                        (:exclude ".dir-locals.el" "test.el" "tests.el" "*-test.el" "*-tests.el" "LICENSE" "README*" "*-pkg.el"))
-                      :source "MELPA" :protocol https :inherit t :depth 1 :ref "f5b9731d54d5297c446551a2bfd02a6ca30d5006"))
+                      :source "MELPA" :protocol https :inherit t :depth 1 :ref "eac37ecf5458b6d554544b1ddb76e3c6fbe3cb2f"))
  (keepass-mode :source #1# :recipe
                (:package "keepass-mode" :fetcher github :repo "ifosch/keepass-mode" :files
                          ("*.el" "*.el.in" "dir" "*.info" "*.texi" "*.texinfo" "doc/dir" "doc/*.info" "doc/*.texi" "doc/*.texinfo" "lisp/*.el" "docs/dir" "docs/*.info" "docs/*.texi" "docs/*.texinfo"
@@ -338,9 +340,9 @@
                                ("extensions/elpaca-use-package.el")
                                :main "extensions/elpaca-use-package.el" :build
                                (:not elpaca--compile-info)
-                               :source "Elpaca extensions" :protocol https :inherit t :depth treeless :ref "7a68b7dc6b73094e0e3829efd009dbc6bd0fb495"))
+                               :source "Elpaca extensions" :protocol https :inherit t :depth treeless :ref "10e65441f34253254272aeacd300574b576894a2"))
  (elpaca :source #1# :recipe
-         (:source nil :protocol https :inherit ignore :depth 1 :repo "https://github.com/progfolio/elpaca.git" :ref "7a68b7dc6b73094e0e3829efd009dbc6bd0fb495" :files
+         (:source nil :protocol https :inherit ignore :depth 1 :repo "https://github.com/progfolio/elpaca.git" :ref "10e65441f34253254272aeacd300574b576894a2" :files
                   (:defaults "elpaca-test.el"
                              (:exclude "extensions"))
                   :build
